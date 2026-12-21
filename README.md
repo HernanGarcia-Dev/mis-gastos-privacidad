@@ -1,4 +1,4 @@
-# Mis Gastos: política de privacidad
+# Miti: política de privacidad
 
 Página publicada en https://hernangarcia-dev.github.io/mis-gastos-privacidad/
 
